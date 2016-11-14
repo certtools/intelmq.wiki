@@ -53,12 +53,12 @@ Table of Contents
 How to Install
 ==============
 
-See [UserGuide](User-Guide.md).
+See [UserGuide](User-Guide).
 
 Developers Guide
 ================
 
-See [Developers Guide](Developers-Guide.md).
+See [Developers Guide](Developers-Guide).
 
 IntelMQ Manager
 ===============
@@ -78,7 +78,7 @@ Data Harmonization
 ==================
 
 IntelMQ use the Data Harmonization. Check the following
-[document](Data-Harmonization.md).
+[document](Data-Harmonization).
 
 How to participate
 ==================
