@@ -117,7 +117,7 @@ Note that this section does not yet define error handling and failure mechanisms
 <a name="fields"></a>
 ## Fields List
 
-A list of allowed fields can be found in [Harmonization-fields.md](Harmonization-fields.md)
+A list of allowed fields can be found in [Harmonization-fields](Harmonization-fields)
 
 <a name="mapping"></a>
 ## Classification

@@ -2,12 +2,7 @@
 Welcome to IntelMQ!
 ===================
 
-.. figure:: https://raw.githubusercontent.com/certtools/intelmq/master/docs/images/Logo_Intel_MQ.png
-   :alt: IntelMQ
-
-   IntelMQ
-
-|Build Status| |Coverage Status| |codecov.io|
+![Intel MQ](https://raw.githubusercontent.com/certtools/intelmq/master/docs/images/Logo_Intel_MQ.png)
 
 **IntelMQ** is a solution for CERTs for collecting and processing
 security feeds, pastebins, tweets and log files using a message queuing
@@ -18,7 +13,7 @@ incident responders an easy way to collect & process threat intelligence
 thus improving the incident handling processes of CERTs.
 
 IntelMQ's design was influenced by
-`AbuseHelper <https://bitbucket.org/clarifiednetworks/abusehelper>`__,
+[AbuseHelper](https://bitbucket.org/clarifiednetworks/abusehelper),
 however it was re-written from scratch and aims at:
 
 -  Reduce the complexity of system administration
@@ -46,30 +41,30 @@ It follows the following basic meta-guidelines:
 Table of Contents
 =================
 
-1. `How to Install <#how-to-install>`__
-2. `Developers Guide <#dev-guide>`__
-3. `IntelMQ Manager <#control-platform>`__
-4. `Incident Handling Automation
-   Project <#incident-handling-automation-project>`__
-5. `Data Harmonization <#data-harmonization>`__
-6. `How to Participate <#how-to-participate>`__
-7. `Licence <#licence>`__
+1. [How to Install](#how-to-install)
+2. [Developers Guide](#dev-guide)
+3. [IntelMQ Manager](#control-platform)
+4. [Incident Handling Automation
+   Project](#incident-handling-automation-project)
+5. [Data Harmonization](#data-harmonization)
+6. [How to Participate](#how-to-participate)
+7. [Licence](#licence>)
 
 How to Install
 ==============
 
-See `UserGuide <docs/User-Guide.md>`__.
+See [UserGuide](User-Guide).
 
 Developers Guide
 ================
 
-See `Developers Guide <docs/Developers-Guide.md>`__.
+See [Developers Guide](Developers-Guide).
 
 IntelMQ Manager
 ===============
 
 Check out this graphical
-`tool <https://github.com/certtools/intelmq-manager>`__ and easily
+[tool](https://github.com/certtools/intelmq-manager) and easily
 manage an IntelMQ system.
 
 Incident Handling Automation Project
@@ -83,7 +78,7 @@ Data Harmonization
 ==================
 
 IntelMQ use the Data Harmonization. Check the following
-`document <docs/Data-Harmonization.md>`__.
+[document](Data-Harmonization).
 
 How to participate
 ==================
@@ -101,10 +96,3 @@ Licence
 
 This software is licensed under GNU Affero General Public License
 version 3
-
-.. |Build Status| image:: https://travis-ci.org/certtools/intelmq.svg?branch=master
-   :target: https://travis-ci.org/certtools/intelmq
-.. |Coverage Status| image:: https://coveralls.io/repos/github/certtools/intelmq/badge.svg?branch=master
-   :target: https://coveralls.io/github/certtools/intelmq?branch=master
-.. |codecov.io| image:: https://codecov.io/github/certtools/intelmq/coverage.svg?branch=master
-   :target: https://codecov.io/github/certtools/intelmq?branch=master
